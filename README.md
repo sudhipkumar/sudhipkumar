@@ -43,14 +43,6 @@
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=sudhipkumar&show_icons=true&theme=dracula" alt="Sudhip's GitHub Stats" />
-</div>
-
----
-
 
 ## Connect with Me
 
