@@ -42,13 +42,6 @@
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sudhipkumar&show_icons=true&theme=dracula" alt="Sudhip's GitHub Stats" />
-</div>
-
----
 
 ## Connect with Me
 
@@ -58,5 +51,8 @@
   </a>
   <a href="https://www.linkedin.com/in/sudhip-kumar-sahoo" target="_blank">
     <img src="https://img.shields.io/static/v1?label=&message=LinkedIn&color=0077B5&logo=linkedin&logoColor=white&style=for-the-badge" height="35" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/sudhipppp/" target="_blank">
+    <img src="https://img.shields.io/static/v1?label=&message=instagram&color=0077B5&logo=instagram&logoColor=white&style=for-the-badge" height="35" alt="Instagram" />
   </a>
 </div>
