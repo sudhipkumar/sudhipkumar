@@ -13,6 +13,7 @@
 - 🎨 Experienced in building responsive interfaces with **React.js, Redux Toolkit, and Tailwind CSS**.
 - 🌱 Currently expanding skills in **AWS, Docker, Redis, and PostgreSQL**.
 - 📫 Reach me at: [sudhipkumar15@gmail.com](mailto:sudhipkumar15@gmail.com)
+- ⚡ Fun fact: I once climbed Mount Everest Base Camp!
 
 ---
 
@@ -37,8 +38,16 @@
 
 ## Featured Projects
 
-- **Employee Time & Productivity Tracker** — Centralized time-tracking, timesheet grids, and leave management built with **Java, Spring Boot, Spring Data JPA, MySQL, React.js, Redux Toolkit, and Tailwind CSS**, featuring DTO mapping, global exception handling, and `@Transactional` batch operations.
-- **E-Commerce Inventory & Order Management Platform** — Full-stack platform with **JWT & role-based access control** (Customer, Vendor, Admin), product filtering, cart/checkout, and automatic stock deduction using **Spring Boot, Spring Security, MySQL, and React.js**.
+- **Employee Time & Productivity Tracker** : Centralized time-tracking, timesheet grids, and leave management built with **Java, Spring Boot, Spring Data JPA, MySQL, React.js, Redux Toolkit, and Tailwind CSS**, featuring DTO mapping, global exception handling, and `@Transactional` batch operations.
+- **E-Commerce Inventory & Order Management Platform** : Full-stack platform with **JWT & role-based access control** (Customer, Vendor, Admin), product filtering, cart/checkout, and automatic stock deduction using **Spring Boot, Spring Security, MySQL, and React.js**.
+
+---
+
+## GitHub Stats
+
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=sudhipkumar&show_icons=true&theme=dracula" alt="Sudhip's GitHub Stats" />
+</div>
 
 ---
 
