@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi, I'm Sudhip Kumar Sahoo <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h1>
-  <h3>Java Full Stack Developer | Spring Boot · Spring Security (JWT) · MySQL · React.js · TS</h3>
+  <h3>Java Full Stack Developer | Spring Boot · Spring Security (JWT) · MySQL · React.js</h3>
   <p>Building enterprise web applications, RESTful APIs, role-based access control, and responsive UIs from India.</p>
 </div>
 
