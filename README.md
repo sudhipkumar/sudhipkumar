@@ -13,7 +13,7 @@
 - 🎨 Experienced in building responsive interfaces with **React.js, Redux Toolkit, and Tailwind CSS**.
 - 🌱 Currently expanding skills in **AWS, Docker, Redis, and PostgreSQL**.
 - 📫 Reach me at: [sudhipkumar15@gmail.com](mailto:sudhipkumar15@gmail.com)
-- ⚡ Fun fact: I once climbed Mount Everest Base Camp
+- ⚡ Fun fact: I once climbed Mount Everest Base Camp!
 
 ---
 
